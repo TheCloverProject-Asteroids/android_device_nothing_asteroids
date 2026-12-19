@@ -188,6 +188,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     NothingEsimSwitcher \
+    NothingEuiccDisabler \
     default-permissions-com.google.android.euicc.xml \
     privapp-permissions-com.google.android.euicc.xml
 
