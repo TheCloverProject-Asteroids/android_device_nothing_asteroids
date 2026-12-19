@@ -1274,6 +1274,7 @@ system_ext/lib64/libqcc.so
 system_ext/lib64/libqcc_file_agent_sys.so
 system_ext/lib64/libqccdme.so
 system_ext/lib64/libqccfileservice.so
+system/lib64/libprotobuf-cpp-full-6.33.5.so:system_ext/lib64/libprotobuf-cpp-full-6.33.5.so
 system_ext/lib64/vendor.qti.hardware.qccsyshal@1.0.so
 system_ext/lib64/vendor.qti.hardware.qccsyshal@1.1.so
 system_ext/lib64/vendor.qti.hardware.qccsyshal@1.2-halimpl.so
