@@ -25,3 +25,11 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     SystemDevice=Asteroids \
     SystemName=Asteroids
 
+# Updater
+PRODUCT_PACKAGES += \
+    AsteroidsUpdaterOverlay \
+    Updater
+
+PRODUCT_PRODUCT_PROPERTIES += \
+    net.pixelos.build_type=ci
+
